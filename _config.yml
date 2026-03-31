@@ -1,0 +1,10 @@
+title: NaluForge
+description: Open-source AI automation tooling for founders
+url: https://naluforge.github.io
+baseurl: ""
+theme: null
+plugins: []
+exclude:
+  - docs/
+  - .superpowers/
+  - README.md
